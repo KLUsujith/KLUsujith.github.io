@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Gaddamadugu Sujith | Software Engineer & Cyber Security Specialist</title>
+  
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Gaddamadugu Sujith | Software Engineer Portfolio">
+  <meta name="description" content="Portfolio of Gaddamadugu Sujith: B.Tech CSE in Cyber Security & Blockchain at KL University (CGPA 8.78). Experienced in Full-Stack development (Spring Boot, React), C++ systems, and cloud architecture.">
+  <meta name="keywords" content="Gaddamadugu Sujith, Portfolio, Software Engineer, Spring Boot, React, C++, Cyber Security, Blockchain, Vijayawada, Full Stack Developer">
+  <meta name="author" content="Gaddamadugu Sujith">
+  <meta name="theme-color" content="#080c14">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gaddamadugu Sujith | Developer Portfolio">
+  <meta property="og:description" content="Explore full-stack platforms, low-level C++ game engines, cloud certifications, and technical projects.">
+  <meta property="og:image" content="assets/images/auction/landingpage.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Ambient Glowing Background & Grid Pattern -->
+  <div class="ambient-bg">
+    <div class="ambient-grid"></div>
+    <div class="glow-orb-1"></div>
+    <div class="glow-orb-2"></div>
+    <div class="glow-orb-3"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo-link">
+        <span class="logo-badge">GS</span>
+        <span>Sujith<span style="color:var(--accent-cyan)">.dev</span></span>
+      </a>
+
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu">☰</button>
+
+      <nav>
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#terminal" class="nav-link">Terminal</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><button onclick="openResumeModal()" class="nav-cta-btn" style="cursor:pointer; border:none;">View Resume</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>Available for SDE / Cybersecurity Roles & Internships</span>
+      </div>
+
+      <h1 class="hero-title">
+        Hi, I'm <span class="hero-gradient-text">Gaddamadugu Sujith</span><br>
+        Building Resilient Systems & Scalable Code.
+      </h1>
+
+      <div class="hero-typing-wrap">
+        <span>&gt; </span>
+        <span id="typing-role">Cyber Security &amp; Blockchain Specialist</span>
+        <span class="cursor"></span>
+      </div>
+
+      <p class="hero-bio">
+        Computer Science Engineering student at <strong>K L University</strong> (CGPA <strong>8.78/10</strong>) specializing in 
+        <strong>Cyber Security &amp; Blockchain</strong>. Hands-on expertise engineering production-grade full-stack platforms with 
+        <strong>Java, Spring Boot, React, and MySQL</strong>, low-level game loops in <strong>C++17 &amp; SDL2</strong>, and certified in 
+        <strong>MongoDB &amp; Microsoft Azure Cloud</strong>.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="#projects" class="btn btn-primary">
+          <span>🚀 Explore Projects</span>
+        </a>
+        <button onclick="openResumeModal()" class="btn btn-secondary">
+          <span>📄 View Resume</span>
+        </button>
+        <a href="#terminal" class="btn btn-terminal-trigger">
+          <span>$ Launch Recruiter CLI</span>
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <span>✉️ Contact Me</span>
+        </a>
+      </div>
+
+      <!-- Quick Metrics Bar -->
+      <div class="metrics-row">
+        <div class="glass-card metric-card">
+          <div class="metric-icon-box">🎓</div>
+          <div>
+            <div class="metric-val">8.78</div>
+            <div class="metric-label">B.Tech CGPA (KL University)</div>
+          </div>
+        </div>
+
+        <div class="glass-card metric-card">
+          <div class="metric-icon-box">⚡</div>
+          <div>
+            <div class="metric-val">2+</div>
+            <div class="metric-label">High-Impact Featured Projects</div>
+          </div>
+        </div>
+
+        <div class="glass-card metric-card">
+          <div class="metric-icon-box">🏆</div>
+          <div>
+            <div class="metric-val">2</div>
+            <div class="metric-label">Industry Certifications (Azure &amp; MongoDB)</div>
+          </div>
+        </div>
+
+        <div class="glass-card metric-card">
+          <div class="metric-icon-box">🛡️</div>
+          <div>
+            <div class="metric-val">100%</div>
+            <div class="metric-label">Security-First &amp; ACID Concurrency</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section id="about">
+      <div class="section-tag">&lt;About /&gt;</div>
+      <h2 class="section-title">Engineering Philosophy &amp; Background</h2>
+      <p class="section-desc">
+        A deep passion for software engineering, distributed systems, low-level mechanics, and data integrity.
+      </p>
+
+      <div class="glass-card" style="padding: 36px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px;">
+          <div>
+            <h3 style="font-size: 1.3rem; font-weight: 700; color: #fff; margin-bottom: 12px;">
+              Who I Am
+            </h3>
+            <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 16px;">
+              I am a Computer Science Engineering student currently pursuing my Bachelor of Technology in 
+              <strong>Cyber Security &amp; Blockchain</strong> at K L Deemed to be University, Vijayawada. 
+              My engineering approach bridges high-level web microservices with low-level systems programming.
+            </p>
+            <p style="color: var(--text-secondary); line-height: 1.7;">
+              Whether architecting atomic real-time auctions with WebSocket synchronization and secure JWT httpOnly cookies, 
+              or optimizing frame-rate physics loops in C++ using high-resolution hardware counters and AABB collision resolution, 
+              I strive for clean, modular, and maintainable software.
+            </p>
+          </div>
+
+          <div>
+            <h3 style="font-size: 1.3rem; font-weight: 700; color: #fff; margin-bottom: 12px;">
+              Core Focus Areas
+            </h3>
+            <div style="display: flex; flex-direction: column; gap: 14px;">
+              <div style="display: flex; gap: 14px; align-items: flex-start;">
+                <div style="color: var(--accent-cyan); font-size: 1.2rem;">🔒</div>
+                <div>
+                  <strong style="color: #fff; font-size: 0.95rem;">Cyber Security &amp; Blockchain:</strong>
+                  <p style="color: var(--text-muted); font-size: 0.88rem;">Secure authentication schemes, input sanitization, cryptographic protocols, role-based access control (RBAC), and distributed ledger logic.</p>
+                </div>
+              </div>
+
+              <div style="display: flex; gap: 14px; align-items: flex-start;">
+                <div style="color: var(--accent-blue); font-size: 1.2rem;">⚙️</div>
+                <div>
+                  <strong style="color: #fff; font-size: 0.95rem;">Backend &amp; Distributed Systems:</strong>
+                  <p style="color: var(--text-muted); font-size: 0.88rem;">RESTful services in Spring Boot and Django, relational schema design in MySQL, document aggregation in MongoDB, and containerization with Docker.</p>
+                </div>
+              </div>
+
+              <div style="display: flex; gap: 14px; align-items: flex-start;">
+                <div style="color: var(--accent-purple); font-size: 1.2rem;">🎮</div>
+                <div>
+                  <strong style="color: #fff; font-size: 0.95rem;">Systems &amp; Game Engine Programming:</strong>
+                  <p style="color: var(--text-muted); font-size: 0.88rem;">C++17, SDL2 hardware rendering, fixed timestep loops, lerp camera interpolations, and memory-conscious algorithms.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Matrix Section -->
+    <section id="skills">
+      <div class="section-tag">&lt;Tech Stack /&gt;</div>
+      <h2 class="section-title">Technical Skills &amp; Competencies</h2>
+      <p class="section-desc">
+        A comprehensive toolkit built through coursework, certifications, and production-ready applications.
+      </p>
+
+      <!-- Category Filter Tabs -->
+      <div class="skills-filter-nav">
+        <button class="skill-tab-btn active" data-filter="all">All Skills</button>
+        <button class="skill-tab-btn" data-filter="languages">Languages</button>
+        <button class="skill-tab-btn" data-filter="backend">Backend &amp; APIs</button>
+        <button class="skill-tab-btn" data-filter="frontend">Frontend</button>
+        <button class="skill-tab-btn" data-filter="databases">Databases</button>
+        <button class="skill-tab-btn" data-filter="cloud">Cloud &amp; DevOps</button>
+        <button class="skill-tab-btn" data-filter="core">Core CS &amp; Tools</button>
+      </div>
+
+      <!-- Skills Grid -->
+      <div class="skills-grid" id="skills-grid">
+        <!-- Languages -->
+        <div class="glass-card skill-card" data-category="languages">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🐍</span>
+              <span class="skill-title">Python</span>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="languages">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">☕</span>
+              <span class="skill-title">Java</span>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="languages">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">⚡</span>
+              <span class="skill-title">C++ (C++17)</span>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="languages">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🔧</span>
+              <span class="skill-title">C</span>
+            </div>
+            <span class="skill-badge">Proficient</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 82%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="languages">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🗄️</span>
+              <span class="skill-title">SQL</span>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+        </div>
+
+        <!-- Backend -->
+        <div class="glass-card skill-card" data-category="backend">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🍃</span>
+              <span class="skill-title">Spring Boot</span>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="backend">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🦄</span>
+              <span class="skill-title">Django</span>
+            </div>
+            <span class="skill-badge">Proficient</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="backend">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🔌</span>
+              <span class="skill-title">REST APIs &amp; JWT</span>
+            </div>
+            <span class="skill-badge">Expert</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="backend">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">📦</span>
+              <span class="skill-title">Maven</span>
+            </div>
+            <span class="skill-badge">Proficient</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 82%;"></div></div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="glass-card skill-card" data-category="frontend">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">⚛️</span>
+              <span class="skill-title">ReactJS</span>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="frontend">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🎨</span>
+              <span class="skill-title">HTML5 &amp; CSS3</span>
+            </div>
+            <span class="skill-badge">Expert</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+        </div>
+
+        <!-- Databases -->
+        <div class="glass-card skill-card" data-category="databases">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🐬</span>
+              <span class="skill-title">MySQL</span>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="databases">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🍃</span>
+              <span class="skill-title">MongoDB</span>
+            </div>
+            <span class="skill-badge">Certified</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 88%;"></div></div>
+        </div>
+
+        <!-- Cloud & DevOps -->
+        <div class="glass-card skill-card" data-category="cloud">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">☁️</span>
+              <span class="skill-title">Microsoft Azure</span>
+            </div>
+            <span class="skill-badge">AZ-900</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="cloud">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🚀</span>
+              <span class="skill-title">AWS (EC2 / S3)</span>
+            </div>
+            <span class="skill-badge">Proficient</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="cloud">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🐳</span>
+              <span class="skill-title">Docker</span>
+            </div>
+            <span class="skill-badge">Proficient</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 82%;"></div></div>
+        </div>
+
+        <!-- Core CS & Tools -->
+        <div class="glass-card skill-card" data-category="core">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🐙</span>
+              <span class="skill-title">Git &amp; GitHub</span>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="core">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🛠️</span>
+              <span class="skill-title">CMake</span>
+            </div>
+            <span class="skill-badge">Proficient</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 78%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="core">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">📊</span>
+              <span class="skill-title">Power BI &amp; Analytics</span>
+            </div>
+            <span class="skill-badge">Proficient</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 82%;"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="core">
+          <div class="skill-header">
+            <div class="skill-name-wrap">
+              <span class="skill-icon">🧩</span>
+              <span class="skill-title">Data Structures &amp; OOP</span>
+            </div>
+            <span class="skill-badge">Advanced</span>
+          </div>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 92%;"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Featured Projects Section -->
+    <section id="projects">
+      <div class="section-tag">&lt;Work &amp; Case Studies /&gt;</div>
+      <h2 class="section-title">Featured Engineering Projects</h2>
+      <p class="section-desc">
+        End-to-end architectures demonstrating real-time concurrency, low-level game loops, and production security.
+      </p>
+
+      <div class="projects-container">
+        <!-- Project 1: Online Auction System -->
+        <article class="glass-card project-card-featured">
+          <div class="project-media-side">
+            <img src="assets/images/auction/auction_demo.gif" alt="Online Auction System Demo Walkthrough" class="project-main-media">
+            <div class="media-badge-overlay">🎬 Live Product Walkthrough</div>
+            
+            <!-- Mini Thumbnail Strip -->
+            <div class="screenshot-mini-strip">
+              <div class="thumb-preview" onclick="openAuctionLightbox(0)" title="Landing Page">
+                <img src="assets/images/auction/landingpage.png" alt="Landing">
+              </div>
+              <div class="thumb-preview" onclick="openAuctionLightbox(1)" title="Bidding Room">
+                <img src="assets/images/auction/auctionpage.png" alt="Bidding Room">
+              </div>
+              <div class="thumb-preview" onclick="openAuctionLightbox(2)" title="User Dashboard">
+                <img src="assets/images/auction/dashboard.png" alt="Dashboard">
+              </div>
+              <div class="thumb-preview" onclick="openAuctionLightbox(3)" title="Winner Screen">
+                <img src="assets/images/auction/auctionwinner.png" alt="Winner Screen">
+              </div>
+              <div class="thumb-preview" onclick="openAuctionLightbox(4)" title="My Bids">
+                <img src="assets/images/auction/mybids.png" alt="My Bids">
+              </div>
+              <div class="thumb-preview" onclick="openAuctionLightbox(5)" title="Admin Panel">
+                <img src="assets/images/auction/admindashboard.png" alt="Admin Panel">
+              </div>
+            </div>
+          </div>
+
+          <div class="project-info-side">
+            <span class="section-tag" style="margin-bottom: 0;">Full-Stack Real-Time Platform</span>
+            <h3 class="project-title">Online Auction System</h3>
+            <p class="project-tagline">Real-Time Bidding Platform with WebSocket Concurrency &amp; Admin Analytics</p>
+            
+            <p class="project-desc-text">
+              A production-ready full-stack auction system designed to solve high-frequency race conditions during 
+              competitive bidding while providing secure authentication and automated lifecycle management.
+            </p>
+
+            <ul class="feature-bullet-list">
+              <li class="feature-bullet">
+                <span class="bullet-icon">✦</span>
+                <span><strong>Real-Time Concurrency:</strong> Socket.io room architecture with atomic updates ensuring zero race conditions when multiple users bid simultaneously.</span>
+              </li>
+              <li class="feature-bullet">
+                <span class="bullet-icon">✦</span>
+                <span><strong>Secure Authentication:</strong> JWT stored inside httpOnly secure cookies, bcrypt password hashing, and role-based route protection (User vs Admin).</span>
+              </li>
+              <li class="feature-bullet">
+                <span class="bullet-icon">✦</span>
+                <span><strong>Lifecycle Engine:</strong> Server-side countdown timers with automated winner detection and instant email notifications via Resend API.</span>
+              </li>
+              <li class="feature-bullet">
+                <span class="bullet-icon">✦</span>
+                <span><strong>Optimized Performance:</strong> React Query caching, hover-based data prefetching, View Transitions API animations, and relational schema indexing.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech-tags">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">ReactJS</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">Socket.io</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">Maven</span>
+              <span class="tech-tag">Docker</span>
+              <span class="tech-tag">AWS EC2</span>
+            </div>
+
+            <div class="project-action-btns">
+              <a href="https://auction.ihavetech.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                <span>🌐 Live Demo</span>
+              </a>
+              <a href="https://github.com/KLUsujith/online-auction-system" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <span>📦 GitHub Repo</span>
+              </a>
+              <button onclick="openAuctionLightbox(0)" class="btn btn-secondary">
+                <span>🔍 Inspect Gallery (6 Screens)</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: OpenClaw 2D Platform Game -->
+        <article class="glass-card project-card-featured">
+          <div class="project-media-side">
+            <img src="assets/images/openclaw/gameplay.gif" alt="OpenClaw 2D Platform Game Gameplay Preview" class="project-main-media">
+            <div class="media-badge-overlay">🕹️ 60 FPS Fixed Timestep Engine</div>
+          </div>
+
+          <div class="project-info-side">
+            <span class="section-tag" style="margin-bottom: 0;">Low-Level Systems &amp; Game Dev</span>
+            <h3 class="project-title">OpenClaw 2D Platform Game</h3>
+            <p class="project-tagline">Classic Action Platformer Engine Engineered in C++17 &amp; SDL2</p>
+            
+            <p class="project-desc-text">
+              A modernized retro 2D platforming engine inspired by the 1997 classic <em>Captain Claw</em>, 
+              focusing on tight responsive controls, deterministic physics, and modular object-oriented engine architecture.
+            </p>
+
+            <ul class="feature-bullet-list">
+              <li class="feature-bullet">
+                <span class="bullet-icon">✦</span>
+                <span><strong>Responsive Physics:</strong> Implemented variable-height jumping, acceleration curves, friction, <strong>Coyote Time</strong> (120ms ledge grace window), and <strong>Jump Buffering</strong> (100ms early input buffer).</span>
+              </li>
+              <li class="feature-bullet">
+                <span class="bullet-icon">✦</span>
+                <span><strong>Custom AABB Collision Engine:</strong> Developed multi-axis separation logic preventing tunneling through solid walls, floating platforms, and hazard spike pits.</span>
+              </li>
+              <li class="feature-bullet">
+                <span class="bullet-icon">✦</span>
+                <span><strong>Optimized Hardware Rendering:</strong> Deterministic 60 FPS loop using <code>SDL_GetPerformanceCounter</code>, VSync synchronization, and dynamic Lerp camera interpolation.</span>
+              </li>
+              <li class="feature-bullet">
+                <span class="bullet-icon">✦</span>
+                <span><strong>Enemy AI &amp; Combat:</strong> Directional melee sword combat with active hitboxes, knockback vectors, and platform-patrolling guards with edge-turn detection.</span>
+              </li>
+            </ul>
+
+            <div class="project-tech-tags">
+              <span class="tech-tag">C++17</span>
+              <span class="tech-tag">SDL2</span>
+              <span class="tech-tag">CMake</span>
+              <span class="tech-tag">OOP Architecture</span>
+              <span class="tech-tag">Game Loops</span>
+              <span class="tech-tag">AABB Physics</span>
+              <span class="tech-tag">Git</span>
+            </div>
+
+            <div class="project-action-btns">
+              <button onclick="openOpenClawArcade()" class="btn btn-primary">
+                <span>🎮 Play Game in Browser</span>
+              </button>
+              <a href="https://github.com/KLUsujith/openclaw-platformer" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <span>📦 GitHub Repo</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Education & Academics Section -->
+    <section id="education">
+      <div class="section-tag">&lt;Academic Track /&gt;</div>
+      <h2 class="section-title">Education &amp; Qualifications</h2>
+      <p class="section-desc">
+        Strong theoretical computer science foundation paired with specialized security and blockchain coursework.
+      </p>
+
+      <div class="timeline-grid">
+        <div class="glass-card edu-card">
+          <div class="edu-time">Sep 2023 – Jun 2027 (Expected)</div>
+          <h3 class="edu-degree">Bachelor of Technology (B.Tech) in Cyber Security &amp; Blockchain</h3>
+          <div class="edu-inst">K L Deemed to be University · Vijayawada, India</div>
+          <div class="edu-grade">CGPA: 8.78 / 10.0</div>
+          
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; margin-top: 6px;">
+            Focused on secure software development, cryptographic primitives, distributed ledgers, relational and NoSQL databases, 
+            data structures, operating systems, and computer networks. Active participant in coding competitions and technical hackathons.
+          </p>
+        </div>
+
+        <div class="glass-card edu-card">
+          <div class="edu-time">Aug 2021 – Jul 2023</div>
+          <h3 class="edu-degree">Intermediate (Class XII) · MPC</h3>
+          <div class="edu-inst">Sri Saraswathi Junior College · Ongole, India</div>
+          <div class="edu-grade">Percentage: 88%</div>
+          
+          <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; margin-top: 6px;">
+            Rigorous training in Advanced Mathematics, Physics, and Chemistry, laying a solid foundation in analytical reasoning, 
+            calculus, and algorithmic problem-solving.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Certifications Section -->
+    <section id="certifications">
+      <div class="section-tag">&lt;Credentials /&gt;</div>
+      <h2 class="section-title">Verified Industry Certifications</h2>
+      <p class="section-desc">
+        Industry-recognized certifications validating real-world database design and cloud architecture capabilities.
+      </p>
+
+      <div class="timeline-grid">
+        <div class="glass-card cert-card">
+          <div class="cert-badge-img">🍃</div>
+          <div class="cert-content">
+            <h4>MongoDB Associate Developer</h4>
+            <div class="cert-issuer">MongoDB University · Verified Developer Credential</div>
+            <p class="cert-skills">
+              Validated expertise in NoSQL data modeling, document schemas, CRUD operations, aggregation pipelines, 
+              compound indexing, and high-throughput query performance tuning.
+            </p>
+          </div>
+        </div>
+
+        <div class="glass-card cert-card" style="border-left-color: var(--accent-blue);">
+          <div class="cert-badge-img" style="color: var(--accent-blue);">☁️</div>
+          <div class="cert-content">
+            <h4>Microsoft Azure Fundamentals (AZ-900)</h4>
+            <div class="cert-issuer">Microsoft · Certified Professional</div>
+            <p class="cert-skills">
+              Validated foundational knowledge of cloud architecture, compute/networking/storage services, 
+              security benchmarks, identity management (Azure AD/Entra ID), compliance, and cloud governance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Interactive Recruiter CLI Terminal ("Dev Mode") -->
+    <section id="terminal">
+      <div class="section-tag">&lt;Developer Shell /&gt;</div>
+      <h2 class="section-title">Interactive Recruiter CLI</h2>
+      <p class="section-desc">
+        Are you a developer or tech recruiter? Type commands or click the chips below to query my credentials directly from the command line.
+      </p>
+
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-dots">
+            <span class="tdot red"></span>
+            <span class="tdot yellow"></span>
+            <span class="tdot green"></span>
+          </div>
+          <span class="terminal-title">sujith@portfolio: ~ (bash 5.2)</span>
+          <span style="font-size:0.75rem; color:var(--text-muted);">UTF-8</span>
+        </div>
+
+        <div class="terminal-body" id="terminal-output">
+          <div class="term-line">
+            <span style="color:#38bdf8;">Welcome to Sujith's Interactive Developer Terminal v2.4</span>
+          </div>
+          <div class="term-line" style="color:var(--text-muted);">
+            Type <span class="term-user">'help'</span> or click the suggestion buttons below to inspect skills, projects, and contact info.
+          </div>
+          <div class="term-line">
+            <span class="term-prompt">sujith@portfolio</span>:<span class="term-path">~</span>$ <span class="term-user">about</span>
+          </div>
+          <div class="term-line term-output">
+            <span class="term-prompt">Gaddamadugu Sujith</span> | Vijayawada, India<br>
+            Computer Science Engineering student at <span class="term-user">K L University</span> (CGPA: 8.78/10).<br>
+            Specializing in <span class="term-path">Cyber Security &amp; Blockchain</span> with hands-on full-stack &amp; C++ systems development experience.
+          </div>
+        </div>
+
+        <div style="padding: 0 24px 20px 24px;">
+          <div class="term-input-row">
+            <span class="term-prompt">sujith@portfolio</span>:<span class="term-path">~</span>$&nbsp;
+            <input type="text" id="terminal-input" class="term-input" placeholder="Type a command (e.g. help, skills, projects, hire) and hit Enter..." autocomplete="off" spellcheck="false">
+          </div>
+
+          <div class="term-chips-row">
+            <span style="color:var(--text-muted); font-size:0.75rem; display:flex; align-items:center;">Quick Commands:</span>
+            <button class="term-chip" data-cmd="skills">skills</button>
+            <button class="term-chip" data-cmd="projects">projects</button>
+            <button class="term-chip" data-cmd="certs">certs</button>
+            <button class="term-chip" data-cmd="education">education</button>
+            <button class="term-chip" data-cmd="hire">hire</button>
+            <button class="term-chip" data-cmd="contact">contact</button>
+            <button class="term-chip" data-cmd="cat resume">cat resume</button>
+            <button class="term-chip" data-cmd="clear">clear</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Contact & Connect Hub -->
+    <section id="contact">
+      <div class="section-tag">&lt;Get in Touch /&gt;</div>
+      <h2 class="section-title">Let's Connect &amp; Collaborate</h2>
+      <p class="section-desc">
+        Interested in hiring me, collaborating on open-source, or discussing software engineering &amp; cybersecurity opportunities? Reach out anytime!
+      </p>
+
+      <div class="contact-grid">
+        <!-- Contact Details -->
+        <div class="glass-card contact-info-card">
+          <h3 style="font-size: 1.3rem; font-weight: 700; color: #fff;">Direct Channels</h3>
+
+          <!-- Email -->
+          <div class="contact-method">
+            <div class="contact-icon-box">✉️</div>
+            <div>
+              <div class="contact-label">EMAIL ADDRESS</div>
+              <div class="contact-val">
+                gaddamadugusujith@gmail.com
+                <button class="copy-btn" onclick="copyToClipboard('gaddamadugusujith@gmail.com', 'Email')" title="Copy email">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="contact-method">
+            <div class="contact-icon-box">📞</div>
+            <div>
+              <div class="contact-label">PHONE / WHATSAPP</div>
+              <div class="contact-val">
+                +91 8639871729
+                <button class="copy-btn" onclick="copyToClipboard('+918639871729', 'Phone number')" title="Copy phone">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location -->
+          <div class="contact-method">
+            <div class="contact-icon-box">📍</div>
+            <div>
+              <div class="contact-label">LOCATION</div>
+              <div class="contact-val">Vijayawada, Andhra Pradesh, India</div>
+            </div>
+          </div>
+
+          <!-- Links -->
+          <div style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 12px;">
+            <a href="https://github.com/KLUsujith" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="font-size: 0.85rem; padding: 8px 16px;">
+              <span>🐙 GitHub Profile</span>
+            </a>
+            <button onclick="openResumeModal()" class="btn btn-secondary" style="font-size: 0.85rem; padding: 8px 16px;">
+              <span>📄 View Resume</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form id="contact-form" class="glass-card contact-form">
+          <h3 style="font-size: 1.3rem; font-weight: 700; color: #fff; margin-bottom: 4px;">Send a Direct Message</h3>
+          
+          <div class="form-group">
+            <label for="contact-name" class="form-label">Your Name</label>
+            <input type="text" id="contact-name" class="form-input" placeholder="e.g. Alex Morgan" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email" class="form-label">Your Email</label>
+            <input type="email" id="contact-email" class="form-input" placeholder="e.g. alex@company.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message" class="form-label">Message / Opportunity</label>
+            <textarea id="contact-message" class="form-textarea" placeholder="Hi Sujith, I came across your portfolio and wanted to discuss a role/project with you..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: fit-content; margin-top: 8px;">
+            <span>📨 Send Message</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-text">
+        © 2026 <strong>Gaddamadugu Sujith</strong>. Engineered with modern HTML5, CSS3, &amp; Vanilla JavaScript.
+      </div>
+      <ul class="footer-links">
+        <li><a href="#hero">Back to Top ↑</a></li>
+        <li><a href="https://github.com/KLUsujith" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="mailto:gaddamadugusujith@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: Screenshot Lightbox -->
+  <div id="lightbox-modal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-top-bar">
+        <span class="modal-title" id="lightbox-title">Auction Screenshot Preview</span>
+        <button id="lightbox-close" class="modal-close-btn" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-content-area lightbox-body">
+        <div class="lightbox-img-wrapper">
+          <button id="lightbox-prev" class="lightbox-nav-btn lightbox-prev" aria-label="Previous screenshot">‹</button>
+          <img id="lightbox-img" src="" alt="Project Screenshot" class="lightbox-img">
+          <button id="lightbox-next" class="lightbox-nav-btn lightbox-next" aria-label="Next screenshot">›</button>
+        </div>
+        <p id="lightbox-desc" class="lightbox-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: OpenClaw Arcade Game Modal -->
+  <div id="arcade-modal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width: 860px;">
+      <div class="modal-top-bar">
+        <span class="modal-title">🎮 Captain Claw: OpenClaw 2D Platformer Arcade</span>
+        <button id="arcade-close" class="modal-close-btn" aria-label="Close arcade">✕</button>
+      </div>
+      <div class="modal-content-area" style="padding: 16px;">
+        <div class="arcade-iframe-wrapper">
+          <iframe id="arcade-iframe" src="" title="OpenClaw Playable Demo"></iframe>
+        </div>
+        <div style="margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 0.85rem; color: #94a3b8; background: #070a12; padding: 10px 16px; border-radius: 8px; border: 1px solid var(--border-color);">
+          <div>
+            <strong style="color: #f8fafc;">Controls:</strong> [A]/[D] Move &bull; [Space] Jump &bull; [J] Sword Attack &bull; [R] Restart Level
+          </div>
+          <div style="color: var(--accent-cyan); font-family: var(--font-mono);">
+            Engineered with C++17 &amp; SDL2 logic
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: Resume Viewer Modal -->
+  <div id="resume-modal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width: 800px;">
+      <div class="modal-top-bar">
+        <span class="modal-title">📄 Gaddamadugu Sujith - Resume Overview</span>
+        <div style="display:flex; gap:12px; align-items:center;">
+          <button onclick="window.print()" class="btn btn-secondary" style="font-size:0.75rem; padding: 4px 10px;">🖨️ Print / Save PDF</button>
+          <button id="resume-close" class="modal-close-btn" aria-label="Close resume">✕</button>
+        </div>
+      </div>
+      <div class="modal-content-area" style="font-size: 0.92rem; line-height: 1.6; color: #cbd5e1;">
+        <!-- Resume Header -->
+        <div style="border-bottom: 1px solid var(--border-color); padding-bottom: 16px; margin-bottom: 20px;">
+          <h2 style="font-size: 1.8rem; font-weight: 800; color: #fff;">Gaddamadugu Sujith</h2>
+          <div style="color: var(--accent-cyan); font-family: var(--font-mono); font-size: 0.9rem; margin-top: 4px;">
+            Vijayawada, Andhra Pradesh, India &bull; gaddamadugusujith@gmail.com &bull; +91 8639871729
+          </div>
+          <div style="margin-top: 6px; font-size: 0.85rem; color: var(--text-muted);">
+            GitHub: github.com/KLUsujith &bull; Specialization: Cyber Security &amp; Blockchain
+          </div>
+        </div>
+
+        <!-- Summary -->
+        <div style="margin-bottom: 20px;">
+          <h4 style="color: #fff; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Profile Summary</h4>
+          <p>
+            Computer Science Engineering student specializing in Cyber Security and Blockchain with hands-on experience in Python,
+            C++, C, SQL, Java, Spring Boot, Django, REST APIs, MySQL, AWS, Docker, and Git. Experienced in developing full-stack 
+            applications, designing relational databases, building RESTful services, implementing authentication and validation, 
+            and solving programming problems. Strong interest in software engineering, backend development, cloud computing, and scalable application development.
+          </p>
+        </div>
+
+        <!-- Education -->
+        <div style="margin-bottom: 20px;">
+          <h4 style="color: #fff; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Education</h4>
+          <div style="display:flex; justify-content: space-between; font-weight: 600; color: #fff;">
+            <span>K L Deemed to be University, Vijayawada, India</span>
+            <span style="color: var(--accent-cyan); font-family: var(--font-mono);">Sep 2023 – Jun 2027</span>
+          </div>
+          <div>B.Tech in Cyber Security &amp; Blockchain · <strong>CGPA: 8.78 / 10</strong></div>
+
+          <div style="display:flex; justify-content: space-between; font-weight: 600; color: #fff; margin-top: 10px;">
+            <span>Sri Saraswathi Junior College, Ongole, India</span>
+            <span style="color: var(--accent-cyan); font-family: var(--font-mono);">Aug 2021 – Jul 2023</span>
+          </div>
+          <div>Intermediate, Board of Education · <strong>Percentage: 88%</strong></div>
+        </div>
+
+        <!-- Technical Skills -->
+        <div style="margin-bottom: 20px;">
+          <h4 style="color: #fff; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Technical Skills</h4>
+          <ul style="padding-left: 18px;">
+            <li><strong>Programming Languages:</strong> Python, Java, C++, C, SQL</li>
+            <li><strong>Backend Development:</strong> Spring Boot, Django, REST APIs, Maven</li>
+            <li><strong>Frontend Development:</strong> HTML, CSS, ReactJS</li>
+            <li><strong>Databases:</strong> MySQL, MongoDB, SQL</li>
+            <li><strong>Cloud &amp; DevOps:</strong> AWS, Docker, Microsoft Azure</li>
+            <li><strong>Developer Tools:</strong> Git, CMake, Power BI, Excel</li>
+            <li><strong>Core Concepts:</strong> OOP, Data Structures &amp; Algorithms, Problem Solving</li>
+          </ul>
+        </div>
+
+        <!-- Major Projects -->
+        <div style="margin-bottom: 20px;">
+          <h4 style="color: #fff; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Major Projects</h4>
+          
+          <div style="margin-bottom: 12px;">
+            <div style="display:flex; justify-content: space-between; font-weight: 600; color: #fff;">
+              <span>Online Auction System</span>
+              <span style="color: var(--accent-cyan); font-size: 0.85rem;">Java, Spring Boot, MySQL, REST APIs, Maven, Git</span>
+            </div>
+            <ul style="padding-left: 18px; margin-top: 4px;">
+              <li>Developed a full-stack real-time auction platform with live bidding rooms and dynamic status tracking.</li>
+              <li>Engineered secure authentication, bid validation, and automated auction lifecycle logic.</li>
+              <li>Designed relational MySQL schemas to manage users, items, bids, and transaction histories.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div style="display:flex; justify-content: space-between; font-weight: 600; color: #fff;">
+              <span>OpenClaw 2D Platform Game</span>
+              <span style="color: var(--accent-cyan); font-size: 0.85rem;">C++, SDL2, Game Dev, Git, CMake</span>
+            </div>
+            <ul style="padding-left: 18px; margin-top: 4px;">
+              <li>Engineered a retro 2D platformer engine inspired by Captain Claw using modern C++17 and SDL2.</li>
+              <li>Implemented Coyote Time, Jump Buffering, AABB collision detection, and 60 FPS fixed timestep rendering loop.</li>
+              <li>Engineered responsive combat slashes, guard patrol AI, and lerp camera tracking.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Certifications & Languages -->
+        <div>
+          <h4 style="color: #fff; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px;">Certifications &amp; Languages</h4>
+          <p>
+            <strong>Certifications:</strong> MongoDB Associate Developer &bull; Microsoft Azure Fundamentals (AZ-900)<br>
+            <strong>Languages:</strong> Telugu (Native), English (Fluent), Hindi (Fluent)
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
