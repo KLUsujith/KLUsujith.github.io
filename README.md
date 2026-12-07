@@ -87,7 +87,7 @@ You can deploy your portfolio directly as your personal GitHub site at `https://
    git push -u origin main
    ```
 3. Go to **Repository Settings** -> **Pages**, set branch to **main**, and click **Save**.
-4. Your website will be live at `file:///C:/Users/sujit/Downloads/index.html` within 60 seconds!
+4. Your website will be live at `https://klusujith.github.io/` within 60 seconds!
 
 ### 2. Vercel / Netlify (1-Click Drag & Drop)
 - **Vercel**: Install the Vercel CLI (`npm i -g vercel`) and run `vercel`, or link your GitHub repository on [vercel.com](https://vercel.com).
